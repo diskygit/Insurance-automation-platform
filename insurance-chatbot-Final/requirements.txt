@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+aiomysql
+python-dotenv
+pydantic
+python-multipart
+httpx
+cryptography

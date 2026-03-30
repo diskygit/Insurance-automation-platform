@@ -1,0 +1,32 @@
+[
+  {
+    "id": "TRACK-1770884365480",
+    "insurer": "DNI",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "TRACK-1770883641639",
+    "insurer": "DNI",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "TRACK-1770881168935",
+    "insurer": "DNI",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "TRACK-1770879118923",
+    "insurer": "DNI",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "TRACK-1770878042525",
+    "insurer": "Alsagar",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "TRACK-1770877656039",
+    "insurer": "Methaq",
+    "status": "PENDING"
+  }
+]

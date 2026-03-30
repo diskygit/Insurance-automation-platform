@@ -1,0 +1,97 @@
+# Request Payloads
+
+## Question Answer Payload (from chatbot_json.txt)
+
+```json
+{
+    "insurer": "methaq",
+    "email": "qc@autotradetech.com",
+    "mobile": "0523781053",
+    "nationality_code": "IND",
+    "address": "Al Karama, Dubai, UAE",
+    "city": "Dubai",
+    "po_box": "380006",
+    "policy_type": "Comprehensive",
+    "claim_free_years": "0-0",
+    "ncb": "",
+    "policy_start_date": "",
+    "dni_scheme": "(65S) Comprehensive Standard (For Vehicle Value Up To 250,000)",
+    "source": "Friend Referra",
+    "marital_status": "Married",
+    "vehicle_mileage": "15",
+    "registration_issue_place": "",
+    "transaction_type": "New Vehicle Registration",
+    "emirates_city": "Dubai",
+    "po_box_location": "Dubai"
+}
+```
+
+## 6 Docs JSON Payload (from doc_json.txt)
+
+### 1. Emirates ID Front (Emirates.jpg)
+```json
+{
+  "full_name": "Bobby Rajan",
+  "dob": "30/05/1986",
+  "gender": "male",
+  "nationality": "INDIA",
+  "emirates_id": "784-1986-2334656-0",
+  "emirates_id_expiry": "13/12/2026"
+}
+```
+
+### 2. Emirates ID Back (e_back.jpg)
+```json
+{
+    "driver_occupation": "Banks"
+}
+```
+
+### 3. UAE Driving License Front (Drivivng.jpg)
+```json
+{
+  "license_number": "4288280",
+  "full_name": "Bobby Rajan Punnottu Abraham Rajan",
+  "nationality": "INDIA",
+  "dob": "30/05/1986",
+  "license_issue_date": "15/06/2022",
+  "license_expiry_date": "15/06/2029",
+  "license_issue_place": "Dubai"
+}
+```
+
+### 5. Vehicle Registration Card Front (MulkiyaFront.jpg)
+```json
+{
+  "plate_number": "72115",
+  "plate_code": "Q",
+  "registration_place": "Dubai",
+  "full_name": "Bobby Rajan Punnottu Abraham Rajan",
+  "nationality": "INDIA",
+  "previous_policy_expiry": "23/10/2025",
+  "first_reg_date": "25/09/2023",
+  "tcf_number": "20238362",
+  "insurance_type": "Third Party",
+  "current_insurance_type": "",
+  "vehicle_usage": "PRIVATE",
+  "registered_type": "",
+  "plate_source": "Dubai",
+  "previous_policy_number": "17/2024/007277"
+}
+```
+
+### 6. Vehicle Registration Card Back (mulkiyaback.jpg)
+```json
+{
+  "vehicle_make": "TOYOTA",
+  "vehicle_model": "YARIS",
+  "vehicle_year": "2016",
+  "chassis_no": "MHFBT9F36G6064545",
+  "engine_number": "Z322012",
+  "vehicle_colour": "White",
+  "weight_empty": "1100",
+  "weight_full": "2100",
+  "passenger_count": "5",
+  "region": "GCC"
+}
+```
